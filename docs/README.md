@@ -103,7 +103,7 @@ Markdown служит рабочей версией отчётов. После �
 | Золотухина Алина | UC-02 и SD-02 по материалам ПЗ № 2–3 |  |
 | Кретов Иван | UC-03 и SD-03 по материалам ПЗ № 2–3 |  |
 | Терпугов Иван Андреевич, ДЭ 22-24, ivanivan48 | UC-04, SD-04, оформление своей части ПЗ № 4 | [Markdown](md/terpugov-report.md), [Word](doc/terpugov-report.docx), [PlantUML](draw/sd-04.puml) |
-| Улакин Никита | UC-05 и SD-05 по материалам ПЗ № 2–3 | UC-05, SD-05, оформление своей части ПЗ № 4 | [Markdown](md/ulakin-report.md), [Word](doc/ulakin-report.docx), [PlantUML](draw/sd-05.puml) |
+| Улакин Никита, ДЭ 22-24, wal111qu | UC-05, SD-05, оформление своей части ПЗ № 4 | [Markdown](md/ulakin-report.md), [Word](doc/ulakin-report.docx), [PlantUML](draw/sd-05.puml) |
 
 ## Проверка и вывод
 
