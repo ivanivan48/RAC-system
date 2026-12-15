@@ -18,11 +18,16 @@ from recovery import issue_code, reset_password
 from registration import register
 from storage import connect
 
-TITLE = "RAC-system | Главное меню"
+TITLE = "RAC-system | Регистрация и доступ"
 
 
 def password(prompt):
     return getpass(prompt) if sys.stdin.isatty() else input(prompt)
+
+
+def registration_help():
+    print("Введите фамилию и имя, уникальную почту и пароль от 8 символов.")
+    print("Подтвердите пароль и согласие на обработку данных.")
 
 
 def signup(db):
@@ -67,6 +72,7 @@ def browse():
 
 def guest_commands(db):
     return {
+        "7": ("Правила регистрации", registration_help),
         "1": ("Регистрация", lambda: signup(db)),
         "2": ("Вход", lambda: signin(db)),
         "3": ("Восстановление пароля", lambda: recover(db)),
