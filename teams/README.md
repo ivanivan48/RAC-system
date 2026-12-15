@@ -6,7 +6,7 @@
 |Золотухина Алина, ДЭ 22-24||
 |Кретов Иван, ДЭ 22-24||
 |Терпугов Иван Андреевич, ДЭ 22-24|[ivanivan48](https://github.com/ivanivan48)|
-|Улакин Никита, ДЭ 22-24||[wal111qu](https://github.com/wal111qu)|
+|Улакин Никита, ДЭ 22-24|[wal111qu](https://github.com/wal111qu)|
 
 [Индивидуальный отчёт Ивана Терпугова](../docs/md/terpugov-report.md).
 [Индивидуальный отчёт Никиты Улакина](../docs/md/ulakin-report.md).
