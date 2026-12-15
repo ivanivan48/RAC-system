@@ -39,6 +39,14 @@ def signin(db):
     return login(db, input("Почта > "), password("Пароль > "))
 
 
+def enter_code(db):
+    email = input("Почта > ")
+    code = input("Код восстановления > ")
+    first = password("Новый пароль > ")
+    reset_password(db, email, code, first, password("Повторите пароль > "))
+    print("Пароль изменён.")
+
+
 def recover(db):
     email = input("Почта > ")
     print("Учебный код на 3 часа", issue_code(db, email))
@@ -70,6 +78,7 @@ def guest_commands(db):
         "1": ("Регистрация", lambda: signup(db)),
         "2": ("Вход", lambda: signin(db)),
         "3": ("Восстановление пароля", lambda: recover(db)),
+        "9": ("Использовать полученный код", lambda: enter_code(db)),
     }
 
 
