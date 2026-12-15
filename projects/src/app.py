@@ -60,6 +60,10 @@ def selection(use_llm):
     show_catalog(items)
 
 
+def by_price():
+    show_catalog(sorted(filter_catalog(), key=lambda item: item["price_rub"]))
+
+
 def browse():
     print("Категории:", ", ".join(CATEGORIES))
     show_catalog(filter_catalog(input("Категория или Enter для всех > ")))
@@ -76,6 +80,7 @@ def guest_commands(db):
 def account_commands(session, use_llm):
     return {
         "4": ("Подбор техники", lambda: selection(use_llm)),
+        "11": ("Каталог по возрастанию цены", by_price),
         "5": ("Каталог", browse),
         "6": ("Выйти из аккаунта", None),
     }
