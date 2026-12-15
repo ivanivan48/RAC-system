@@ -35,6 +35,12 @@ def signup(db):
     print(f"Создан личный кабинет №{uid}. Войдите в систему.")
 
 
+def session_info(session):
+    import time
+    minutes = max(0, int((session.expires - time.monotonic()) / 60))
+    print(f"{session.email} | Осталось полных минут: {minutes}")
+
+
 def signin(db):
     return login(db, input("Почта > "), password("Пароль > "))
 
@@ -78,6 +84,7 @@ def account_commands(session, use_llm):
         "4": ("Подбор техники", lambda: selection(use_llm)),
         "5": ("Каталог", browse),
         "6": ("Выйти из аккаунта", None),
+        "8": ("Сведения о сеансе", lambda: session_info(session)),
     }
 
 
