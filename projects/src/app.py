@@ -18,7 +18,7 @@ from recovery import issue_code, reset_password
 from registration import register
 from storage import connect
 
-TITLE = "RAC-system | Главное меню"
+TITLE = "RAC-system | Подбор сельхозтехники"
 
 
 def password(prompt):
@@ -48,6 +48,11 @@ def recover(db):
     print("Пароль изменён.")
 
 
+def ranges():
+    for item in filter_catalog():
+        print(f'{item["name"]} | {item["min_area_ha"]}–{item["max_area_ha"]} га')
+
+
 def selection(use_llm):
     def classify(text):
         print("Запрос к локальной модели Ollama…")
@@ -75,6 +80,7 @@ def guest_commands(db):
 
 def account_commands(session, use_llm):
     return {
+        "10": ("Диапазоны площадей", ranges),
         "4": ("Подбор техники", lambda: selection(use_llm)),
         "5": ("Каталог", browse),
         "6": ("Выйти из аккаунта", None),
